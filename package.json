@@ -13,6 +13,6 @@
     "cheerio": "^1.0.0-rc.10",
     "fastify": "^3.20.1",
     "fastify-static": "^4.2.3",
-    "firebase": "^8.9.1"
+    "firebase": "^13.5.0"
   }
 }
